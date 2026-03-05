@@ -1,0 +1,3 @@
+FROM n8nio/n8n
+
+EXPOSEC5678
